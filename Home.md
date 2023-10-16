@@ -20,6 +20,11 @@
 5. Y cuando salga este recuadro ya esta instalado
 ![](https://github.com/valsam2023/repositorio2023/blob/main/Java%206.png?raw=true)
 ### Instalación de NetBeans
+1. Ingresar al link
+![](https://github.com/valsam2023/repositorio2023/blob/main/Netbeans%201.png?raw=true)
+2. Cuando se complete la carga abrir el archivo
+![](https://github.com/valsam2023/repositorio2023/blob/main/Netbeans%202.png?raw=true)
+
 ## Instalación de Lenguaje Python
 ### Instalación de Python 
 ### Instalación de SublimeText
