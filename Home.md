@@ -8,10 +8,12 @@
 3. Cuando se complete la carga, abrir la descarga
 
 ![](https://github.com/valsam2023/repositorio2023/blob/main/Java%203.png?raw=true)
+
 4. Hacer clic en Next
 
 ![](https://github.com/valsam2023/repositorio2023/blob/main/Java%204.png?raw=true)
 ![](https://github.com/valsam2023/repositorio2023/blob/main/Java%205.png?raw=true)
+
 
 
 5. Y cuando salga este recuadro ya esta instalado
