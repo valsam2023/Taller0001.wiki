@@ -6,6 +6,7 @@
 2. Ir a la sección de Windows y seleccionar la segunda opción ¨x64 Installer¨
 ![](https://github.com/valsam2023/repositorio2023/blob/main/Java%202.png?raw=true)
 3. Cuando se complete la carga, abrir la descarga
+
 ![](https://github.com/valsam2023/repositorio2023/blob/main/Java%203.png?raw=true)
 4. Hacer clic en Next
 ![](https://github.com/valsam2023/repositorio2023/blob/main/Java%204.png?raw=true)
