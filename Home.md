@@ -27,6 +27,8 @@
 ![](https://github.com/valsam2023/repositorio2023/blob/main/Netbeans%2022.png?raw=true)
 
 3. Clic en Next
+
+
 ![](https://github.com/valsam2023/repositorio2023/blob/main/Netbeans%2033.png?raw=true)
 
 4. Clic en aceptar terminos
@@ -37,6 +39,8 @@
 ![](https://github.com/valsam2023/repositorio2023/blob/main/Netbeans%2055.png?raw=true)
 
 6. Clic en Instalar y listo
+
+
 ![](https://github.com/valsam2023/repositorio2023/blob/main/Netbeans%2066.png?raw=true)
 ## Instalación de Lenguaje Python
 ### Instalación de Python 
