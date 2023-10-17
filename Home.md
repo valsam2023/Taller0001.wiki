@@ -44,4 +44,15 @@
 ![](https://github.com/valsam2023/repositorio2023/blob/main/Netbeans%2066.png?raw=true)
 ## Instalación de Lenguaje Python
 ### Instalación de Python 
+1. Ir al link y clic en descargar
+![](https://github.com/valsam2023/repositorio2023/blob/main/Python%201.png?raw=true)
+
+2. Abrir el documento cuando termine la descarga
+
+![](https://github.com/valsam2023/repositorio2023/blob/main/Python%202.png?raw=true) 
+
+3. Seleccionar esa opción y clic en instalar 
+
+![](https://github.com/valsam2023/repositorio2023/blob/main/Python%203.png?raw=true)
+
 ### Instalación de SublimeText
