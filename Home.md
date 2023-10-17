@@ -56,3 +56,22 @@
 ![](https://github.com/valsam2023/repositorio2023/blob/main/Python%203.png?raw=true)
 
 ### Instalación de SublimeText
+1. Ir al link y clic en la opción de Windows 
+![](https://github.com/valsam2023/repositorio2023/blob/main/Sublimet1.png?raw=true)
+
+2. Abrir el archivo cuando termine su descarga 
+
+![](https://github.com/valsam2023/repositorio2023/blob/main/Sublimet2.png?raw=true)
+
+3. Clic en Next
+
+![](https://github.com/valsam2023/repositorio2023/blob/main/Sublimet3.png?raw=true)
+
+4. Clic en Install
+
+![](https://github.com/valsam2023/repositorio2023/blob/main/Sublimet4.png?raw=true)
+
+
+5. Y eso es todo :)
+
+![](https://github.com/valsam2023/repositorio2023/blob/main/Sublimet5.png?raw=true)
